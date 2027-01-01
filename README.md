@@ -7,6 +7,14 @@ EmergIQ is an interactive simulation platform designed to help learners improve 
 
 The platform combines gamified learning, decision-based simulations, and artificial intelligence to create an engaging learning experience. It evaluates learner decisions using Retrieval-Augmented Generation (RAG) and locally hosted Large Language Models (LLMs).
 
+
+## Live Demo
+
+🔗 https://emergiq.onrender.com
+
+The hosted educational demo uses rubric-based evaluation
+when the local Ollama-powered AI evaluator is unavailable.
+
 ## Problem Statement
 
 Traditional medical education often focuses on theoretical knowledge, while emergency situations require quick thinking, effective decision-making, and the ability to handle complex clinical and ethical challenges.
