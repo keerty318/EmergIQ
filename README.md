@@ -15,6 +15,10 @@ The platform combines gamified learning, decision-based simulations, and artific
 The hosted educational demo uses rubric-based evaluation
 when the local Ollama-powered AI evaluator is unavailable.
 
+## 🎥 Project Demonstration
+
+🔗 [Watch EmergIQ Demo](https://drive.google.com/file/d/106r-Z3ZzaVW3WSk6U9u1R3buonEjVH0X/view?usp=sharing)
+
 ## Problem Statement
 
 Traditional medical education often focuses on theoretical knowledge, while emergency situations require quick thinking, effective decision-making, and the ability to handle complex clinical and ethical challenges.
